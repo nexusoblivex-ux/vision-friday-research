@@ -1,0 +1,6 @@
+*
+!.gitignore
+!README.md
+!five_role_router.py
+!friday_public_review.py
+!LICENSE
